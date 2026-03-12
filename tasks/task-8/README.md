@@ -1222,7 +1222,7 @@ pause
 |Статус заказа	|primary	|db.getMongo().setReadPref('primary'); db.orders.findOne({ _id: ObjectId("...") }, { status: 1 })	|< 1 сек|
 |Корзина пользователя	|primary	|db.getMongo().setReadPref('primary'); db.carts.findOne({ session_id: 'sess_0', status: 'active' })	|< 100 мс|
 
-#8. Заключение
+# 8. Заключение
 Предложенный комплекс мер позволяет решить проблему "горячих" шардов:
 
 |Мера	|Описание	|Метрики для контроля	|Эффект|
